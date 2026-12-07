@@ -1,0 +1,115 @@
+# Revisión de cierre y trazabilidad del informe final — 7 de diciembre de 2026
+
+**Proyecto:** HUB CONECTA · Desafío 01: Caracterización de usuarios del Hub Providencia.  
+**Equipo:** INGENIA 5.  
+**Tipo de entrada:** revisión documental y organización del cierre. No acredita una clase, prueba o piloto realizado en esta fecha.
+
+## 1. Propósito y antecedentes
+
+Organizar la actualización de la bitácora antes de completar el informe final, utilizando la ficha del desafío, el informe de avance de octubre, el PDF revisado por Isabel Alvarado y el formato obligatorio del informe final proporcionados por el equipo.
+
+El último seguimiento publicado corresponde al [21/11](./2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md). Allí el equipo reporta diez prestaciones operativas en un prototipo web local. Esa confirmación se conserva: la ausencia de capturas en el repositorio no significa que las prestaciones no existan, pero limita su verificación documental.
+
+Al preparar esta revisión, el equipo informa que recibirá próximamente capturas del dashboard de parte de un integrante. Su incorporación y análisis están pendientes.
+
+## 2. Foco del desafío y observación docente
+
+Comentario comunicado por el equipo: **«Agregar más características, ej. dashboard»**.
+
+**Interpretación de trabajo del equipo:** precisar qué características de los usuarios se registran y cómo el dashboard permite consultar perfiles, frecuencia, espacios y patrones de uso. Esta interpretación debe contrastarse con la plataforma; no equivale a una especificación adicional confirmada por la docente.
+
+La ficha exige un prototipo de registro de ingresos y, cuando sea viable, salidas; una base estructurada con variables relevantes; y un dashboard o visualización con indicadores de frecuencia, perfiles, espacios utilizados y patrones de uso. La reserva es parte del flujo de la propuesta; el objetivo del proyecto es cuantificar y caracterizar usuarios.
+
+### Comprobaciones que deben documentarse
+
+| Dimensión | Evidencia necesaria | Precaución de interpretación |
+| --- | --- | --- |
+| Perfil | Campos reales de registro y categorías disponibles; gráfico o tabla por perfil | No añadir categorías ni resultados como implementados antes de comprobarlos. |
+| Frecuencia | Visitas registradas por período y cuentas con más de una visita | Una cuenta no garantiza una persona física única. |
+| Espacios utilizados | Visita o asistencia vinculada al espacio, si el sistema captura esa relación | Reservas por espacio describen demanda de agenda; no prueban utilización efectiva. |
+| Patrones horarios | Fecha y hora de ingresos y, por separado, intervalos reservados | No presentar horas reservadas como permanencia real. |
+| Reservas y asistencia | Estados, cancelaciones y validaciones sobre conjuntos comparables | Sin validación no equivale automáticamente a ausencia comprobada. |
+| Visitas espontáneas | Flujo sin reserva y datos mínimos efectivamente capturados | Mantener la distinción con reserva y comprobar cobertura. |
+| Filtros y Excel | Mismo período, filtros y estados en panel y archivo exportado | Excluir credenciales, tokens y datos personales innecesarios. |
+
+Esta tabla es una lista de verificación, no una declaración de resultados ni de funciones adicionales implementadas.
+
+## 3. Registro de observaciones del PDF revisado
+
+| ID | Ubicación en el informe de avance | Observación a resolver | Respaldo que debe incorporarse |
+| --- | --- | --- | --- |
+| O01 | 1.2, página 5 | Evidenciar datos repetidos y reservas coordinadas manualmente, identificando recurso o visita | Extracto fiel de terreno o bitácora, con contexto y referencia. |
+| O02 | 2.3, página 6 | Relacionar cada referente con una decisión de diseño | Tabla referente → función observada → decisión del equipo. |
+| O03 | 2.2, página 6 | Explicar atención espontánea sin cuenta o teléfono | Flujo real, datos mínimos y alternativa asistida que respete el acceso libre. |
+| O04 | 3.2, página 8 | Aclarar inclusión de aprobación y modificación de reservas | Alcance confirmado y pruebas si están implementadas. |
+| O05 | 4.2, página 11 | Controlar cupos y lecturas QR simultáneas | Mecanismo técnico real y resultados de pruebas de concurrencia. |
+| O06 | 5.3, página 13 | Precisar voluntarios, perfiles, tareas y evaluador de recepción en simulación | Protocolo y registro real de participantes y tareas. |
+| O07 | 5.3, página 13 | Definir línea base comparable | Mismas tareas y puntos de inicio/término; tiempos y datos pedidos en ambos flujos. |
+| O08 | 7.1, página 15 | Definir permisos, almacenamiento, conservación y eliminación de Excel | Procedimiento y responsables acordados. |
+| O09 | 8.2, página 16 | Verificar titular del QR y probar presentación por otra persona | Procedimiento y resultado del caso adverso. |
+| O10 | Comentario adicional comunicado por el equipo | Ampliar características y explicación del dashboard | Campos, indicadores, capturas y comprobación de cálculos. |
+
+**Estado inicial de O01–O10:** observaciones registradas; resolución pendiente de contrastar con evidencias actuales. Registrar una observación no significa haberla corregido.
+
+## 4. Cronología que requiere actualización
+
+| Hito | Situación documental al revisar el repositorio |
+| --- | --- |
+| 29/10: entrega y exposición | Informe y presentación PDF disponibles; la entrada conserva la planificación. Confirmar realización y participación. |
+| 05/11, 12/11 y 19/11 | Hitos mencionados en el calendario; faltan registros específicos de lo ejecutado. |
+| 21/11 | Seguimiento publicado con funcionalidades reportadas y pendientes. |
+| 26/11 | Avance previsto; confirmar tareas, demostración, participantes y comentarios. |
+| 03/12 | Feria prevista; confirmar participación, demostración, roles, preguntas y aprendizajes. |
+| 07/12 | Revisión documental actual y preparación del informe; no se declara entrega final realizada. |
+| 10/12 | Defensa planificada según calendario registrado; aún no se presenta como realizada. |
+
+Si se reconstruye una sesión posteriormente, indicar tanto **fecha de la actividad** como **fecha de documentación retrospectiva** y fuente del recuerdo o respaldo. No inventar reuniones ni distribuir artificialmente avances entre fechas.
+
+## 5. Organización de evidencias para el informe obligatorio
+
+| Apartado final | Documentación a reunir |
+| --- | --- |
+| 1–2: problema y solución | Diagnóstico contextualizado, referentes y decisiones; nombre y enlace de bitácora. |
+| 3–4: uso y diseño técnico | Flujos reales, roles, visitas espontáneas, stack confirmado, arquitectura y reglas. |
+| 5: prototipo y método de validación | Alcance real; procedimiento, participantes, repeticiones, instrumentos y criterios. |
+| 6–8: factibilidad, ética y riesgos | Costos y horas reales o estimados identificados; permisos, accesibilidad, exportaciones, riesgos y supuestos verificados. |
+| 9.1: actividades | Fechas, responsables, productos y comparación con planificación. |
+| 9.2: implementación | Capturas o demostración identificadas por función, versión y entorno. |
+| 9.3: pruebas | Resultados observados frente a criterios, con evidencia y denominadores. |
+| 9.4–9.5: mejoras y funcionamiento | Fallas, correcciones, nuevas pruebas, limitaciones y condiciones de continuidad. |
+| 10: conclusiones | Logros y aprendizajes respaldados, pendientes y próximos pasos. |
+| 11: uso de IA | Herramientas efectivamente utilizadas, finalidades, revisión y responsabilidad del equipo. |
+| Referencias y anexos | APA 7 y evidencias numeradas y citadas desde el cuerpo del informe. |
+
+El resumen se redactará al cerrar los resultados y tendrá un máximo de 300 palabras, conforme a la plantilla. Las metas del informe de octubre no deben trasladarse a resultados sin medición.
+
+### Formato de cada prueba
+
+ID · requisito · fecha · versión · entorno · responsable · datos de prueba · pasos · resultado esperado · resultado observado · criterio · cumplida/fallida/no ejecutada · evidencia · incidencia · ajuste y nueva prueba.
+
+Usar datos ficticios o desidentificados en respaldos públicos. Una captura demuestra una pantalla o estado; por sí sola no demuestra precisión de cálculos, seguridad o mejora de tiempos.
+
+## 6. Pendientes inmediatos
+
+- [x] Revisar índice y seguimiento más reciente del repositorio.
+- [x] Registrar la observación sobre características y dashboard.
+- [x] Sistematizar las nueve anotaciones del PDF revisado.
+- [x] Relacionar evidencias pendientes con el formato final.
+- [ ] Confirmar cronología posterior a octubre, participantes y productos.
+- [ ] Recibir capturas del registro de usuario y dashboard.
+- [ ] Confirmar tecnología y versión realmente utilizadas con el desarrollador.
+- [ ] Incorporar resultados reales de pruebas y ajustes.
+- [ ] Documentar feria y retroalimentación efectivamente recibida.
+- [ ] Actualizar índice y documentación técnica con los avances comprobados.
+- [ ] Completar informe final y verificar coherencia entre sus afirmaciones y la bitácora.
+- [ ] Contrastar con rúbrica de evaluación si existe como documento separado.
+
+## 7. Fuentes de esta revisión
+
+- Ficha oficial del Desafío 01 proporcionada por el equipo.
+- Informe de avance de octubre de 2026.
+- «Hub_Conecta_revisado_Isabel_Alvarado(1).pdf»: anotaciones docentes en páginas 5, 6, 8, 11, 13, 15 y 16.
+- «Capstone_Intermedio_Informe_Final_2026_formato_obligatorio (1).docx».
+- Confirmación del equipo el 07/12 sobre próxima recepción de capturas.
+
+[Volver al índice](../README.md)
