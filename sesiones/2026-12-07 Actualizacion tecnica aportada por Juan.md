@@ -112,3 +112,43 @@ Los nombres de archivo que aluden a «reserva y QR» muestran en varios casos un
 Esta actualización permite corregir la descripción técnica y el alcance del informe, pero no permite declarar todas las observaciones docentes resueltas ni cumplimiento íntegro de validación.
 
 [Volver al índice](../README.md)
+
+
+## 10. Complemento de caracterización y evidencias (07/12)
+
+Fuente: MiHUB(1).docx, versión documental 07/12/2026, pp. 2–15, y capturas(1).zip. Se amplía la descripción sin declarar pruebas nuevas.
+
+| Dimensión | Datos o mecanismos reportados | Alcance pendiente |
+| --- | --- | --- |
+| Perfil | Organización, perfil comunitario, intereses (1 a 8), preferencia de avisos | Captura de formulario y categorías reales |
+| Recurrencia | UserTAG, historial de visitas, fechas y personas únicas | La frecuencia individual puede estudiarse desde el historial; no se acredita un KPI específico de recurrencia |
+| Espacios | Espacio, modalidad, motivo de reserva, duración programada, asistentes e ingreso efectivo | Distinguir agenda de uso real; salida solo según origen |
+| Comunidad | Inscripciones y asistencias efectivas a actividades | Separar asistencia de entrada física y evitar duplicidades |
+| Patrones temporales | Día y hora, rangos y comparación con período previo equivalente | Contrastar cálculo con conjunto ficticio conocido |
+| Actividad de hoy | Ingresos y asistencias del día y actividades publicadas actuales/próximas | Indicador descrito en p. 4; falta captura del panel |
+
+Las horas reservadas incluyen confirmadas y expiradas/no-show y excluyen canceladas. El uso efectivo requiere visita. El calendario no mide ocupación física en tiempo real. La base SQLite operativa es data/hub.db; las pruebas utilizan base temporal según la documentación. No publicar la base operativa.
+
+| Figuras de MiHUB | Evidencia | Límite |
+| --- | --- | --- |
+| 1–6, pp. 7–10 | Inicio y catálogo en escritorio, tablet y móvil | Evidencia visual de interfaz |
+| 7–9, p. 11 | Pase QR en tres dispositivos | Emisión no equivale a ingreso |
+| 10–11, pp. 12–13 | Escáner y previsualización de pase válido pendiente | No acredita confirmación final ni prueba física de cámara |
+| 12–14, pp. 14–15 | Historial, Excel abierto y control de exportación | No sustituye XLSX de prueba ni conciliación con panel |
+
+Los originales se conservan fuera del repositorio hasta disponer de copias desidentificadas. Las capturas de formulario y dashboard siguen pendientes.
+
+### Dedicación estimada, no medida (p. 6)
+
+| Fase | Horas-persona estimadas |
+| --- | ---: |
+| Levantamiento, diseño y arquitectura | 20–32 |
+| Backend, datos, autenticación y reglas | 55–80 |
+| Interfaz, accesibilidad y responsividad | 50–75 |
+| Integración, pruebas y correcciones | 35–55 |
+| Documentación y demostración | 12–20 |
+| Total | 172–262 |
+
+No hay planilla verificable ni costos cuantificados. No utilizar estos rangos como horas reales ni afirmar costo cero.
+
+Referencia: documento interno del equipo, *HUB PROVIDENCIA 8: Sistema de reservas, accesos y comunidad. Documentación funcional, técnica y evidencia visual*, versión documental 7 de diciembre de 2026. Los archivos de código y pruebas citados por el documento no se recibieron directamente.
