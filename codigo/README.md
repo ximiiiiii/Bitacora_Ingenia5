@@ -1,6 +1,10 @@
 # Código
 
-Esta carpeta contendrá el código del prototipo Hub Conecta. La propuesta y su arquitectura preliminar están definidas. Se incorporarán las versiones, instrucciones de instalación y evidencias técnicas conforme avance el desarrollo.
+## Estado documental al 07/12/2026
+
+El equipo reportó un prototipo funcional el 21/11 y documentó su demostración en clase el 26/11 y su presentación en la feria del 03/12. Esta carpeta todavía no contiene código fuente, dependencias ni instrucciones de instalación: esa ausencia documental no implica que el prototipo no exista.
+
+Las tecnologías de la sección siguiente corresponden al diseño previsto en octubre. Su coincidencia con la versión realmente desarrollada debe confirmarse con el responsable técnico antes de incorporarlas como implementación final.
 
 ## Diseño técnico previsto
 
@@ -19,3 +23,5 @@ Código fuente, dependencias, instrucciones de ejecución, datos ficticios y cas
 [Ver propuesta vigente](../sesiones/2026-10-15%20Desarrollo%20propuesta%20Hub%20Conecta.md)
 
 [Volver al índice](../README.md)
+
+[Demostración en clase](../sesiones/2026-11-26%20Avance%20prototipo%20y%20organizacion%20feria.md) · [Evidencia de feria](../sesiones/2026-12-03%20Feria%20Capstone%20y%20competencia%20de%20pitch.md)
