@@ -8,9 +8,9 @@
 
 Organizar la actualización de la bitácora antes de completar el informe final, utilizando la ficha del desafío, el informe de avance de octubre, el PDF revisado por Isabel Alvarado y el formato obligatorio del informe final proporcionados por el equipo.
 
-El último seguimiento publicado corresponde al [21/11](./2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md). Allí el equipo reporta diez prestaciones operativas en un prototipo web local. Esa confirmación se conserva: la ausencia de capturas en el repositorio no significa que las prestaciones no existan, pero limita su verificación documental.
+El seguimiento histórico de referencia corresponde al [21/11](./2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md). Allí el equipo reporta diez prestaciones operativas en un prototipo web local. Esa confirmación se conserva: la ausencia de capturas en el repositorio no significa que las prestaciones no existan, pero limita su verificación documental.
 
-Al preparar esta revisión, el equipo informa que recibirá próximamente capturas del dashboard de parte de un integrante. Su incorporación y análisis están pendientes.
+Al cierre documental se recibió MiHUB(1).docx y un conjunto de 14 capturas, seleccionado como evidencia visual definitiva. El dashboard y los campos de registro se describen a partir del documento técnico, sin capturas específicas.
 
 ## 2. Foco del desafío y observación docente
 
@@ -81,7 +81,7 @@ Si se reconstruye una sesión posteriormente, indicar tanto **fecha de la activi
 | 11: uso de IA | Herramientas efectivamente utilizadas, finalidades, revisión y responsabilidad del equipo. |
 | Referencias y anexos | APA 7 y evidencias numeradas y citadas desde el cuerpo del informe. |
 
-El resumen se redactará al cerrar los resultados y tendrá un máximo de 300 palabras, conforme a la plantilla. Las metas del informe de octubre no deben trasladarse a resultados sin medición.
+El formato exige que el resumen se redacte al cerrar los resultados y tendrá un máximo de 300 palabras, conforme a la plantilla. Las metas del informe de octubre no deben trasladarse a resultados sin medición.
 
 ### Formato de cada prueba
 
@@ -96,13 +96,13 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 - [x] Sistematizar las nueve anotaciones del PDF revisado.
 - [x] Relacionar evidencias pendientes con el formato final.
 - [ ] Confirmar cronología posterior a octubre, participantes y productos.
-- [ ] Recibir capturas del registro de usuario y dashboard.
+- [x] Definir el conjunto visual definitivo de 14 capturas; registrar la ausencia de imágenes específicas del formulario y dashboard como limitación.
 - [x] Recibir documentación del desarrollador con tecnologías y versiones de dependencias; versión de código/commit pendiente.
 - [x] Incorporar resultados de pruebas reportados por Juan (11/11 focales, cuatro fallos en suite completa).
 - [ ] Incorporar logs, casos individuales, correcciones y reejecución.
 - [x] Documentar feria, preguntas de jueces y ajuste de preparación oral, con imágenes y videos.
 - [x] Actualizar documentación técnica con alcance y evidencia reportados por Juan; verificar código y cálculos por separado.
-- [ ] Completar informe final y verificar coherencia entre sus afirmaciones y la bitácora.
+- [ ] Verificar coherencia de la copia exacta del informe final entregado con la bitácora.
 - [ ] Contrastar con rúbrica de evaluación si existe como documento separado.
 
 ## 7. Fuentes de esta revisión
@@ -111,9 +111,8 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 - Informe de avance de octubre de 2026.
 - «Hub_Conecta_revisado_Isabel_Alvarado(1).pdf»: anotaciones docentes en páginas 5, 6, 8, 11, 13, 15 y 16.
 - «Capstone_Intermedio_Informe_Final_2026_formato_obligatorio (1).docx».
-- Confirmación del equipo el 07/12 sobre próxima recepción de capturas.
+- Documento técnico MiHUB(1).docx y conjunto visual definitivo seleccionado por el equipo.
 
-[Volver al índice](../README.md)
 
 ## Actualización de seguimiento después de incorporar evidencias
 
@@ -122,7 +121,7 @@ Las entradas del 26/11 y 03/12 y los registros de preparación ya están publica
 
 ## Actualización de trazabilidad tras recepción de MiHUB(1).docx y capturas(1).zip — 07/12
 
-Consultar la [entrada técnica ampliada](./2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md). Se recibió documentación funcional, tecnologías, definiciones de indicadores, resultados reportados y evidencia visual de interfaz. No se recibió captura del dashboard ni formulario, logs originales ni código fuente. 
+Consultar la [entrada técnica ampliada](./2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md). Se recibió documentación funcional, tecnologías, definiciones de indicadores, resultados reportados y evidencia visual de interfaz. No se recibió captura del dashboard ni formulario, logs originales ni código fuente. No se solicitan capturas adicionales para esta versión; la ausencia se registra como límite visual. 
 
 | Observación | Avance con el material nuevo | Estado |
 | --- | --- | --- |
@@ -135,7 +134,8 @@ Consultar la [entrada técnica ampliada](./2026-12-07%20Actualizacion%20tecnica%
 | O07 | No aporta comparación cuantitativa contra línea base | Pendiente |
 | O08 | SQLite, hash, roles y exportación administrativa documentados; conservación/eliminación y responsables no confirmados | Parcial |
 | O09 | Vista de validación y cotejo de datos documentada; prueba adversa de titular no aportada | Parcial |
-| O10 | Campos de caracterización y reglas del dashboard documentados; faltan capturas y contraste de cálculos | Parcial |
+| O10 | Campos de caracterización y reglas del dashboard documentados; sin respaldo visual específico ni contraste de cálculos | Parcial |
 
 Estos estados reflejan el aporte del material nuevo, no una auditoría completa de las correcciones ya efectuadas en el informe entregado. No se declara ninguna observación cerrada exclusivamente por esta documentación.
 
+[Volver al índice](../README.md)
