@@ -55,6 +55,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 | 25-10-2026 | [Actualización del diseño en la entrada del 15/10](./sesiones/2026-10-15%20Desarrollo%20propuesta%20Hub%20Conecta.md) | Actualización documental de la sesión del 15/10; incluye decisiones técnicas y revisión del alcance, indicadores y costos. |
 | 29-10-2026 | [Informe de avance y presentación](./sesiones/2026-10-29%20Entrega%20informe%20y%20presentacion.md) | Informe y presentación en PDF disponibles; confirmar por separado la ejecución de la entrega y exposición. | 
 | 21-11-2026 | [Seguimiento de Unidad 3 y preparación del cierre](./sesiones/2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md) | Diez funciones operativas confirmadas por el equipo; cronograma del curso, validaciones y evidencias pendientes. |
+| Desde el 21/11/2026 | [Preparación grupal del póster](./sesiones/Preparacion%20grupal%20del%20poster%20noviembre%202026.md) | Coordinación por Discord, aportes de los cinco integrantes y póster impreso y utilizado, según confirmación del equipo. |
 | 07-12-2026 | [Revisión de cierre y trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) | Observaciones docentes, caracterización y dashboard; cronología y evidencias necesarias para el informe final. |
 
 ---
