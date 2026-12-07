@@ -1,0 +1,114 @@
+# Actualización técnica aportada por Juan — 07/12/2026
+
+**Proyecto académico:** HUB CONECTA · Equipo INGENIA 5.  
+**Fuente recibida:** MiHUB.docx y capturas.zip, aportados por el responsable de desarrollo a través de Xiomara.  
+**Alcance de esta revisión:** lectura del documento e inspección visual de las 14 capturas del ZIP. No se recibieron código fuente ni logs originales de pruebas en estos archivos. Las verificaciones de código y ejecuciones mencionadas a continuación son reportadas por el documento de Juan, no reproducidas durante esta revisión.
+
+## 1. Identificación y evolución
+
+El documento técnico se titula «HUB PROVIDENCIA 8 — Sistema de reservas, accesos y comunidad», con versión documental 07/12/2026. Se mantiene HUB CONECTA como nombre del proyecto académico; el título técnico no se considera cambio oficial de nombre o versión de software sin confirmación.
+
+La implementación reportada amplía el diseño de octubre: cuenta y perfil comunitario; reservas y acompañantes; pases para acceso libre; visitas físicas; actividades e inscripciones; validación administrativa; analítica y exportación.
+
+No se trasladarán estas funciones retrospectivamente a octubre ni se afirmará que todas estaban disponibles durante la feria sin evidencia de versión.
+
+## 2. Tecnologías reportadas
+
+| Componente | Tecnología documentada por Juan |
+| --- | --- |
+| Backend | Python 3.11+, FastAPI 0.115.4, Uvicorn 0.32.0, Pydantic 2.9.2 |
+| Persistencia | SQLite con SQLAlchemy 2.0.36; migraciones no destructivas reportadas |
+| Interfaz | HTML/Jinja2 3.1.4, CSS y JavaScript; renderizado de servidor y APIs JSON |
+| QR | qrcode 7.4.2, Pillow 10.4.0 y html5-qrcode 2.3.8 |
+| Excel | openpyxl 3.1.5 |
+| Pruebas y configuración | pytest 8.3.3, HTTPX, python-dotenv y pydantic-settings |
+
+El documento indica ejecución local mediante Uvicorn. No acredita una instancia pública disponible al momento de la revisión. Las capturas muestran una dirección de red de demostración, cuya disponibilidad, configuración y alcance de acceso no se comprobaron aquí.
+
+## 3. Funciones y reglas reportadas
+
+- **Cuentas:** registro, inicio/cierre de sesión y edición de perfil. Registro público asigna usuario; verificación de correo depende de configuración SMTP.
+- **Caracterización:** nombre y apellido, RUT, correo, organización, perfil comunitario, intereses, preferencias y UserTAG. El rol técnico usuario/admin es distinto del perfil comunitario.
+- **Reservas:** catálogo, calendario, bloqueos temporales de 10 minutos, capacidad, conflictos, una reserva vigente por persona y acompañantes por UserTAG con QR individual.
+- **Acceso libre:** pase QR pendiente de validación, vigencia provisional de 12 horas y cancelación antes de uso. Emitir el pase no registra ingreso ni garantiza cupo.
+- **Validación:** escáner para reservas, pases y actividades, previsualización, confirmación/rechazo e ingreso manual por UserTAG; controles contra reutilización reportados.
+- **Visitas:** ingresos físicos y, según origen, salidas; se distingue visita de reserva y asistencia a actividad para evitar contar varias veces una misma entrada.
+- **Actividades:** publicación y estados administrativos, cupos, audiencia, inscripción/cancelación y QR individual de asistencia.
+- **Administración:** consultas, filtros, directorio e historial protegidos por rol admin, gestión y exportación.
+
+**Precisiones frente a registros anteriores:** ya no corresponde afirmar de forma absoluta que todo QR pertenece a una reserva, que se excluyen todos los acompañantes o que el prototipo no registra ninguna salida. La fuente reporta tres contextos QR y salida según origen. Esto tampoco permite afirmar permanencia completa de todos los usuarios u ocupación física en tiempo real.
+
+La identificación mediante cuenta y UserTAG no garantiza una persona física única sin controles adicionales. Debe confirmarse cómo se coteja el titular y cómo se atiende a quien no tiene cuenta o teléfono.
+
+## 4. Dashboard: indicadores descritos, evidencia visual pendiente
+
+El documento describe métricas agregadas con filtros por período, perfil comunitario y espacio; comparación con período equivalente y zona horaria America/Santiago.
+
+| Indicador | Definición reportada |
+| --- | --- |
+| Personas únicas | Personas distintas con ingreso físico o asistencia efectiva de actividad en el rango |
+| Ingresos | Entradas físicas por reserva o pase, evitando duplicar asistencia como entrada |
+| Nuevas cuentas | Altas dentro del período |
+| Reservas utilizadas | Reservas con visita/ingreso registrado |
+| Asistencias | Asistencias efectivas validadas |
+| Tasa de asistencia | Asistentes / inscripciones válidas de actividades finalizadas en el rango × 100; sin denominador, «Sin datos» |
+| Uso por espacio/perfil | Eventos segmentados por espacio y perfil comunitario |
+| Demanda por día/hora | Distribución temporal de eventos |
+| Reservas por sala | Horas reservadas según reglas documentadas; no equivalen a permanencia real |
+
+**Cambio de definición:** la tasa anterior corresponde a actividades, no a la tasa de validación de reservas propuesta en octubre. No se mezclarán numeradores ni denominadores.
+
+Los registros históricos sin snapshot pueden recurrir al perfil actual, según el documento, limitando la interpretación histórica de segmentos.
+
+**Pendiente:** ninguna de las 14 capturas del ZIP muestra el dashboard analítico con estos indicadores. La pantalla «Visitas y asistencias» es un historial administrativo; no reemplaza esa captura. Tampoco se recibieron cálculos contrastados contra datos de prueba.
+
+## 5. Resultados de pruebas reportados
+
+| Evidencia informada por Juan | Resultado y alcance |
+| --- | --- |
+| Suite focal de accesos/QR, Excel y filtros | 11/11 aprobadas, según documento |
+| Suite completa más reciente | Cuatro pruebas fallidas; no se indica total de pruebas ni se adjunta salida de ejecución |
+| Corridas históricas | 49/49 y 46/46 en documentos referidos; no sustituyen el resultado actual |
+| Interfaz automatizada | Playwright en varios tamaños y temas reportado; no sustituye prueba física de cámara |
+| Disponibilidad al documentar | Servidor local no respondió en esa comprobación; no implica imposibilidad de ejecutarlo |
+
+El documento agrupa fallos en exclusividad/liberación de reservas, destinatarios de notificaciones y reglas de horario/correo. No se proporcionaron identificadores individuales ni mensajes de error, por lo que no se asigna una causa exacta a cada fallo.
+
+**No se declara suite completa aprobada ni porcentaje global.** Solicitar logs, versión, fecha, entorno, causas, correcciones y nueva ejecución. Las once pruebas focales no acreditan por sí solas todas las funciones ni seguridad integral.
+
+## 6. Exportación y datos
+
+El libro descrito tiene cinco hojas: **Asistencias, Visitas, Reservas, Actividades y Resumen**. Las capturas muestran la interfaz de exportación y un libro abierto, pero no sustituyen el archivo XLSX ni una comparación de sus datos.
+
+Las capturas incluyen nombres, correos, UserTAG, QR y tokens. El ZIP y el documento original no se publican aquí sin revisar qué datos son ficticios, autorización o versiones desidentificadas. Las imágenes con códigos deben prepararse para publicación sin habilitar su uso como comprobantes.
+
+## 7. IA, costos y horas
+
+El documento confirma **ChatGPT** para redacción y recursos visuales y **un agente de código de OpenCode** para programación, coordinación del trabajo y diseño. La declaración final debe describir el alcance y revisión humana real, sin atribuir a personas comprobaciones no confirmadas.
+
+No se aporta un registro validado de gastos. Eso no significa costo cero: deben incluirse o distinguirse gastos de stand, impresión y materiales frente a costos técnicos.
+
+La estimación de **172–262 horas-persona** se declara reconstruida por alcance, no medida ni respaldada por planilla. No se tratará como dedicación real. Sustituye solo como nueva referencia provisional la planificación anterior de 90 horas; ambas son estimaciones de etapas distintas, no resultados comparables de ejecución.
+
+## 8. Inventario visual revisado
+
+- Escritorio: inicio, Mi HUB, pase QR, historial de visitas, control de exportación y Excel (6 capturas).
+- Móvil: inicio, Mi HUB, pase QR, escáner y previsualización de validación (5 capturas).
+- Tablet: inicio, Mi HUB y pase QR (3 capturas).
+
+Los nombres de archivo que aluden a «reserva y QR» muestran en varios casos un **pase de coworking**, que debe identificarse correctamente en pies de figura. El estado válido/pending de previsualización no acredita por sí solo la confirmación definitiva del ingreso.
+
+## 9. Pendientes concretos para cerrar el informe
+
+1. Captura del dashboard y campos/opciones de perfil, con datos ficticios o preparados para publicación.
+2. Logs de la última suite, total de pruebas y detalle de cuatro fallos; correcciones y reejecución si se realizan.
+3. Código o enlace y versión que respalden la implementación, sin credenciales ni base con datos personales.
+4. Archivo Excel de prueba y contraste con panel.
+5. Evidencia de prueba física QR y flujo sin teléfono/cuenta.
+6. Confirmar qué funciones estaban disponibles el 03/12 frente a mejoras posteriores.
+7. Costos reales del equipo y estimación de dedicación confirmada.
+8. Responsables y reglas de conservación/exportación; autorización del catálogo y parámetros institucionales.
+
+Esta actualización permite corregir la descripción técnica y el alcance del informe, pero no permite declarar todas las observaciones docentes resueltas ni cumplimiento íntegro de validación.
+
+[Volver al índice](../README.md)
