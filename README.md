@@ -55,6 +55,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 | 25-10-2026 | [Actualización del diseño en la entrada del 15/10](./sesiones/2026-10-15%20Desarrollo%20propuesta%20Hub%20Conecta.md) | Actualización documental de la sesión del 15/10; incluye decisiones técnicas y revisión del alcance, indicadores y costos. |
 | 29-10-2026 | [Informe de avance y presentación](./sesiones/2026-10-29%20Entrega%20informe%20y%20presentacion.md) | Informe y presentación en PDF disponibles; confirmar por separado la ejecución de la entrega y exposición. | 
 | 21-11-2026 | [Seguimiento de Unidad 3 y preparación del cierre](./sesiones/2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md) | Diez funciones operativas confirmadas por el equipo; cronograma del curso, validaciones y evidencias pendientes. |
+| 07-12-2026 | [Revisión de cierre y trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) | Observaciones docentes, caracterización y dashboard; cronología y evidencias necesarias para el informe final. |
 
 ---
 
@@ -91,7 +92,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 - [x] Registro de planificación de entrega y presentación del 29/10
 - [x] Elaboración e incorporación del PDF de la presentación breve del 29/10
 - [ ] Confirmación de entrega y exposición del 29/10
-- [ ] Registro de retroalimentación docente
+- [x] Registro de retroalimentación docente (07/12; resolución de observaciones pendiente)
 - [ ] Validación y priorización de requerimientos con el Hub
 - [x] Prototipo web informado como funcional por el equipo (21/11; sin auditoría independiente)
 - [ ] Matriz y resultados verificables de pruebas formales del prototipo
@@ -120,3 +121,10 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 - **Planificación oficial:** 26/11 avance y ensayo; 03/12 Feria Capstone (14:00–16:30); 07/12 informe final; 10/12 defensa ante comisión y cierre.
 - **Trazabilidad:** [registro de seguimiento, requisitos, pruebas y próximas actividades](./sesiones/2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md).
 - Las sesiones anteriores se preservan como historia del diseño, no se reescriben retroactivamente.
+
+
+## Actualización documental al 7 de diciembre de 2026
+
+Se inició la revisión de cierre sobre el informe de avance, el PDF anotado por Isabel Alvarado, la ficha del desafío y el formato obligatorio del informe final. Se registraron nueve anotaciones del PDF y el comentario adicional sobre características y dashboard. La [entrada del 07/12](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) relaciona cada pendiente con evidencias y apartados del informe.
+
+Las capturas del dashboard están pendientes de recepción por parte del equipo. Los hitos posteriores al seguimiento del 21/11 requieren completar fechas, participación, productos y resultados reales. Las secciones anteriores conservan su fecha de corte histórica; no acreditan que los pendientes sigan sin desarrollarse, sino que falta incorporar su respaldo actualizado. El informe final y la bitácora permanecen en preparación; esta revisión no equivale a su cierre ni a una validación completa del prototipo.
