@@ -61,6 +61,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 | 03-12-2026 | [Feria Capstone y competencia de pitch](./sesiones/2026-12-03%20Feria%20Capstone%20y%20competencia%20de%20pitch.md) | Montaje grupal, exposición a visitantes y jueces, pitch de Felipe y Joaquín y atención conjunta posterior. |
 | 07-12-2026 | [Revisión de cierre y trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) | Observaciones docentes, caracterización y dashboard; cronología y evidencias necesarias para el informe final. |
 | 07-12-2026 | [Preparación y entrega del informe final](./sesiones/2026-12-07%20Preparacion%20y%20entrega%20del%20informe%20final.md) | Recopilación y revisión grupal por Discord; entrega formal confirmada por el equipo, con copia enviada y comprobante pendientes de incorporación. |
+| Previo al 10/12/2026 | [Preparación de la defensa final](./sesiones/Preparacion%20de%20la%20defensa%20final%20diciembre%202026.md) | Ensayos por Discord, revisión de intervenciones, cronómetro y planificación de PPT obligatoria. Defensa pendiente. |
 
 ---
 
@@ -133,3 +134,8 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 Se inició la revisión de cierre sobre el informe de avance, el PDF anotado por Isabel Alvarado, la ficha del desafío y el formato obligatorio del informe final. Se registraron nueve anotaciones del PDF y el comentario adicional sobre características y dashboard. La [entrada del 07/12](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) relaciona cada pendiente con evidencias y apartados del informe.
 
 Las capturas del dashboard están pendientes de recepción por parte del equipo. Los hitos posteriores al seguimiento del 21/11 requieren completar fechas, participación, productos y resultados reales. Las secciones anteriores conservan su fecha de corte histórica; no acreditan que los pendientes sigan sin desarrollarse, sino que falta incorporar su respaldo actualizado. El equipo confirmó posteriormente la entrega formal del informe final el 07/12, tras recopilar información y revisarlo por Discord. La copia exacta enviada y el comprobante están pendientes de incorporación. La bitácora continúa en actualización; esta revisión no equivale a una validación completa del prototipo.
+
+
+## Indicaciones finales de presentación — actualización del 07/12
+
+La comunicación docente de cierre establece: PPT hasta el **09/12 a las 23:59**, usando la plantilla obligatoria sin cambiar su diseño o estructura; exposición de **10 minutos con todos los integrantes**, seguida de **5 minutos de preguntas**, sin celulares ni apuntes para leer. La jornada del **10/12 es de 14:00 a 17:15**, seguida del cierre en auditorio. Estas indicaciones actualizan horarios anteriores conservados como antecedentes históricos. El equipo informa ensayos por Discord con cronómetro y planificación de la PPT; todavía no se confirma su envío ni la realización de la defensa.
