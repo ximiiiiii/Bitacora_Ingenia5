@@ -102,7 +102,8 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 - [x] Registro de retroalimentación docente (07/12; resolución de observaciones pendiente)
 - [ ] Validación y priorización de requerimientos con el Hub
 - [x] Prototipo web informado como funcional por el equipo (21/11; sin auditoría independiente)
-- [ ] Matriz y resultados verificables de pruebas formales del prototipo
+- [x] Resultados de pruebas focales y suite completa documentados por Juan (11/11 focales y cuatro fallos de suite completa).
+- [ ] Matriz y resultados reproducibles de pruebas formales del prototipo (logs, versión, casos y reejecución).
 - [ ] Autorización y coordinación de piloto en terreno
 - [ ] Evidencias de los hitos docentes del 05/11, 12/11 y 19/11 (si se realizaron)
 - [x] Avance del 26/11: demostración y organización documentadas retrospectivamente; detalle de funciones, pruebas y ensayo pendiente de respaldo
@@ -119,7 +120,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 - Información institucional oficial de la Municipalidad de Providencia y Hub Providencia.
 - Evidencias generadas por el equipo Ingenia 5 (fotografías, mapas, tablas de análisis, registros del pitch).
 
-**Versión vigente (entrada del 15/10 actualizada el 25/10):** [Hub Conecta — actualización del 25/10/2026](./sesiones/2026-10-15%20Desarrollo%20propuesta%20Hub%20Conecta.md). La actualización del 25/10 está incorporada en esa entrada; las sesiones anteriores conservan las etapas previas del proyecto.
+**Antecedente histórico de diseño (entrada del 15/10 actualizada el 25/10):** [Hub Conecta — actualización del 25/10/2026](./sesiones/2026-10-15%20Desarrollo%20propuesta%20Hub%20Conecta.md). La actualización del 25/10 está incorporada en esa entrada; las sesiones anteriores conservan las etapas previas del proyecto.
 
 
 ## Corte de seguimiento al 21 de noviembre de 2026
@@ -134,7 +135,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 
 Se inició la revisión de cierre sobre el informe de avance, el PDF anotado por Isabel Alvarado, la ficha del desafío y el formato obligatorio del informe final. Se registraron nueve anotaciones del PDF y el comentario adicional sobre características y dashboard. La [entrada del 07/12](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) relaciona cada pendiente con evidencias y apartados del informe.
 
-Las capturas del dashboard están pendientes de recepción por parte del equipo. Las entradas posteriores al 21/11 ya documentan la preparación del póster, demostración del 26/11, coordinación de feria, jornada del 03/12 y preparación de defensa. Faltan las evidencias técnicas específicas y los resultados medidos de pruebas. Las secciones anteriores conservan su fecha de corte histórica; no acreditan que los pendientes sigan sin desarrollarse, sino que falta incorporar su respaldo actualizado. El equipo confirmó posteriormente la entrega formal del informe final el 07/12, tras recopilar información y revisarlo por Discord. La copia exacta enviada y el comprobante están pendientes de incorporación. La bitácora continúa en actualización; esta revisión no equivale a una validación completa del prototipo.
+Se recibió la documentación técnica de Juan y evidencia visual de interfaz; las capturas específicas del dashboard analítico y del formulario de registro siguen pendientes. Las entradas posteriores al 21/11 ya documentan la preparación del póster, demostración del 26/11, coordinación de feria, jornada del 03/12 y preparación de defensa. Faltan las evidencias técnicas específicas y los resultados medidos de pruebas. Las secciones anteriores conservan su fecha de corte histórica; no acreditan que los pendientes sigan sin desarrollarse, sino que falta incorporar su respaldo actualizado. El equipo confirmó posteriormente la entrega formal del informe final el 07/12, tras recopilar información y revisarlo por Discord. La copia exacta enviada y el comprobante están pendientes de incorporación. La bitácora continúa en actualización; esta revisión no equivale a una validación completa del prototipo.
 
 
 ## Indicaciones finales de presentación — actualización del 07/12
@@ -144,4 +145,16 @@ La comunicación docente de cierre establece: PPT hasta el **09/12 a las 23:59**
 
 ## Estado técnico documental tras recibir material de Juan — 07/12
 
-Se revisaron MiHUB.docx y 14 capturas. La [actualización técnica](./sesiones/2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md) amplía el alcance con pases de acceso libre, actividades, acompañantes y salidas según origen. La tasa de asistencia reportada corresponde a actividades finalizadas, distinta de la tasa de reservas planificada en octubre. Se reportan 11/11 pruebas focales aprobadas y cuatro fallos en la suite completa; no se recibieron logs ni código para reproducirlos. El ZIP no contiene captura del dashboard analítico. Los originales con datos personales, QR y tokens no se han publicado. Las descripciones anteriores se conservan como etapas históricas, no como especificación técnica final.
+Se integró la documentación de MiHUB(1).docx y el inventario visual de 14 capturas asociado a capturas(1).zip. La [actualización técnica](./sesiones/2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md) amplía el alcance con pases de acceso libre, actividades, acompañantes y salidas según origen. La tasa de asistencia reportada corresponde a actividades finalizadas, distinta de la tasa de reservas planificada en octubre. Se reportan 11/11 pruebas focales aprobadas y cuatro fallos en la suite completa; no se recibieron logs ni código para reproducirlos. El ZIP no contiene captura del dashboard analítico. Los originales con datos personales, QR y tokens no se han publicado. Las descripciones anteriores se conservan como etapas históricas, no como especificación técnica final.
+
+
+### Prioridades de cierre documental
+
+- [x] Complementar la entrada técnica con variables, indicadores, alcance de evidencias y desglose de horas estimadas.
+- [x] Actualizar la matriz de observaciones O01–O10 según el aporte de Juan, sin declarar observaciones cerradas sin respaldo.
+- [ ] Incorporar capturas desidentificadas del formulario y dashboard, y respaldos visuales autorizados.
+- [ ] Confirmar versión de código, logs de pruebas, correcciones, Excel de prueba y validación de QR.
+- [ ] Documentar protocolo de validación, comparación con línea base y reglas de datos y operación con el mandante.
+- [ ] Incorporar informe final exacto, comprobante de entrega y materiales de defensa cuando corresponda.
+
+Consultar la [especificación técnica documentada del 07/12](./sesiones/2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md) y la [matriz de trazabilidad actualizada](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md). Los originales con identificadores y QR se mantienen sin publicación hasta su preparación segura.
