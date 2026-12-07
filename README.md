@@ -58,6 +58,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 | Desde el 21/11/2026 | [Preparación grupal del póster](./sesiones/Preparacion%20grupal%20del%20poster%20noviembre%202026.md) | Coordinación por Discord, aportes de los cinco integrantes y póster impreso y utilizado, según confirmación del equipo. |
 | 26-11-2026 | [Avance del prototipo y organización de la feria](./sesiones/2026-11-26%20Avance%20prototipo%20y%20organizacion%20feria.md) | Demostración en clase a la profesora; distribución de tareas, roles de pitch y stand y materiales previstos. |
 | Previo al 03/12/2026 | [Preparación de la feria y guion del pitch](./sesiones/Preparacion%20de%20la%20feria%20y%20guion%20del%20pitch%202026.md) | Revisión por Discord de materiales, decoración, compras, llegada y guion utilizado en la competencia de pitch. |
+| 03-12-2026 | [Feria Capstone y competencia de pitch](./sesiones/2026-12-03%20Feria%20Capstone%20y%20competencia%20de%20pitch.md) | Montaje grupal, exposición a visitantes y jueces, pitch de Felipe y Joaquín y atención conjunta posterior. |
 | 07-12-2026 | [Revisión de cierre y trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) | Observaciones docentes, caracterización y dashboard; cronología y evidencias necesarias para el informe final. |
 
 ---
@@ -102,7 +103,7 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 - [ ] Autorización y coordinación de piloto en terreno
 - [ ] Evidencias de los hitos docentes del 05/11, 12/11 y 19/11 (si se realizaron)
 - [x] Avance del 26/11: demostración y organización documentadas retrospectivamente; detalle de funciones, pruebas y ensayo pendiente de respaldo
-- [ ] Feria del 03/12: stand, demostración y registro de retroalimentación
+- [x] Feria del 03/12: participación, montaje y roles documentados; detalle de demostración y retroalimentación pendiente
 - [ ] Informe final del 07/12 en formato obligatorio, con anexos
 - [ ] Defensa del 10/12: presentación ante comisión
 
