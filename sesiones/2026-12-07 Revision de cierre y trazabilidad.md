@@ -97,10 +97,11 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 - [x] Relacionar evidencias pendientes con el formato final.
 - [ ] Confirmar cronología posterior a octubre, participantes y productos.
 - [ ] Recibir capturas del registro de usuario y dashboard.
-- [ ] Confirmar tecnología y versión realmente utilizadas con el desarrollador.
-- [ ] Incorporar resultados reales de pruebas y ajustes.
+- [x] Recibir documentación del desarrollador con tecnologías y versiones de dependencias; versión de código/commit pendiente.
+- [x] Incorporar resultados de pruebas reportados por Juan (11/11 focales, cuatro fallos en suite completa).
+- [ ] Incorporar logs, casos individuales, correcciones y reejecución.
 - [x] Documentar feria, preguntas de jueces y ajuste de preparación oral, con imágenes y videos.
-- [ ] Actualizar índice y documentación técnica con los avances comprobados.
+- [x] Actualizar documentación técnica con alcance y evidencia reportados por Juan; verificar código y cálculos por separado.
 - [ ] Completar informe final y verificar coherencia entre sus afirmaciones y la bitácora.
 - [ ] Contrastar con rúbrica de evaluación si existe como documento separado.
 
@@ -117,3 +118,24 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 ## Actualización de seguimiento después de incorporar evidencias
 
 Las entradas del 26/11 y 03/12 y los registros de preparación ya están publicados. Las fotografías, videos optimizados, póster, folletos y captura de organización se enlazan en sus sesiones. Permanecen abiertas las comprobaciones técnicas y de caracterización, la resolución documentada de O01–O10 y la identificación de la versión final del informe. La defensa del 10/12 sigue siendo una actividad futura.
+
+
+## Actualización de trazabilidad tras recepción de MiHUB(1).docx y capturas(1).zip — 07/12
+
+Consultar la [entrada técnica ampliada](./2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md). Se recibió documentación funcional, tecnologías, definiciones de indicadores, resultados reportados y evidencia visual de interfaz. No se recibió captura del dashboard ni formulario, logs originales ni código fuente. 
+
+| Observación | Avance con el material nuevo | Estado |
+| --- | --- | --- |
+| O01 | No aporta evidencia nueva de diagnóstico en terreno | Pendiente de contrastar con registros previos |
+| O02 | No aporta nueva relación referente-decisión | Pendiente de contrastar con benchmarking |
+| O03 | Pases libres y registro manual por UserTAG documentados; atención sin cuenta/teléfono no aclarada | Parcial |
+| O04 | Bloqueos, conflictos, cancelación y reserva vigente documentados; aprobación y modificación no confirmadas | Parcial |
+| O05 | Capacidad, conflictos y controles contra duplicación descritos; cuatro fallos en suite completa y sin prueba de concurrencia adjunta | Parcial |
+| O06 | No aporta protocolo con voluntarios, tareas ni evaluador | Pendiente |
+| O07 | No aporta comparación cuantitativa contra línea base | Pendiente |
+| O08 | SQLite, hash, roles y exportación administrativa documentados; conservación/eliminación y responsables no confirmados | Parcial |
+| O09 | Vista de validación y cotejo de datos documentada; prueba adversa de titular no aportada | Parcial |
+| O10 | Campos de caracterización y reglas del dashboard documentados; faltan capturas y contraste de cálculos | Parcial |
+
+Estos estados reflejan el aporte del material nuevo, no una auditoría completa de las correcciones ya efectuadas en el informe entregado. No se declara ninguna observación cerrada exclusivamente por esta documentación.
+
