@@ -1,7 +1,7 @@
 # Actualización técnica — 07/12/2026
 
 **Proyecto académico:** HUB CONECTA · Equipo INGENIA 5.  
-**Fuente recibida:** MiHUB.docx y capturas.zip, aportados por el responsable de desarrollo a través de Xiomara.  
+**Fuente recibida:** MiHUB(1).docx y conjunto de 14 capturas, aportados por el responsable de desarrollo a través de Xiomara.  
 **Alcance de esta revisión:** lectura del documento e inspección visual de las 14 capturas del ZIP. No se recibieron código fuente ni logs originales de pruebas en estos archivos. Las verificaciones de código y ejecuciones mencionadas a continuación son reportadas por el documento de Juan, no reproducidas durante esta revisión.
 
 ## 1. Identificación y evolución
@@ -40,7 +40,7 @@ El documento indica ejecución local mediante Uvicorn. No acredita una instancia
 
 La identificación mediante cuenta y UserTAG no garantiza una persona física única sin controles adicionales. Debe confirmarse cómo se coteja el titular y cómo se atiende a quien no tiene cuenta o teléfono.
 
-## 4. Dashboard: indicadores descritos, evidencia visual pendiente
+## 4. Dashboard: indicadores y alcance documental
 
 El documento describe métricas agregadas con filtros por período, perfil comunitario y espacio; comparación con período equivalente y zona horaria America/Santiago.
 
@@ -60,7 +60,7 @@ El documento describe métricas agregadas con filtros por período, perfil comun
 
 Los registros históricos sin snapshot pueden recurrir al perfil actual, según el documento, limitando la interpretación histórica de segmentos.
 
-**Pendiente:** ninguna de las 14 capturas del ZIP muestra el dashboard analítico con estos indicadores. La pantalla «Visitas y asistencias» es un historial administrativo; no reemplaza esa captura. Tampoco se recibieron cálculos contrastados contra datos de prueba.
+**Alcance visual:** ninguna de las 14 capturas seleccionadas muestra el dashboard analítico. El historial administrativo no lo reemplaza. Los indicadores se respaldan mediante la documentación técnica; no se recibieron cálculos contrastados contra datos de prueba.
 
 ## 5. Resultados de pruebas reportados
 
@@ -98,20 +98,18 @@ La estimación de **172–262 horas-persona** se declara reconstruida por alcanc
 
 Los nombres de archivo que aluden a «reserva y QR» muestran en varios casos un **pase de coworking**, que debe identificarse correctamente en pies de figura. El estado válido/pending de previsualización no acredita por sí solo la confirmación definitiva del ingreso.
 
-## 9. Pendientes concretos para cerrar el informe
+## 9. Limitaciones y respaldos no visuales
 
-1. Captura del dashboard y campos/opciones de perfil, con datos ficticios o preparados para publicación.
-2. Logs de la última suite, total de pruebas y detalle de cuatro fallos; correcciones y reejecución si se realizan.
-3. Código o enlace y versión que respalden la implementación, sin credenciales ni base con datos personales.
-4. Archivo Excel de prueba y contraste con panel.
-5. Evidencia de prueba física QR y flujo sin teléfono/cuenta.
-6. Confirmar qué funciones estaban disponibles el 03/12 frente a mejoras posteriores.
-7. Costos reales del equipo y estimación de dedicación confirmada.
-8. Responsables y reglas de conservación/exportación; autorización del catálogo y parámetros institucionales.
+1. Logs de la última suite, total de pruebas y detalle de cuatro fallos; correcciones y reejecución si se realizan.
+2. Código o enlace y versión que respalden la implementación, sin credenciales ni base con datos personales.
+3. Archivo Excel de prueba y contraste con panel.
+4. Evidencia de prueba física QR y flujo sin teléfono/cuenta.
+5. Confirmar qué funciones estaban disponibles el 03/12 frente a mejoras posteriores.
+6. Costos reales del equipo y estimación de dedicación confirmada.
+7. Responsables y reglas de conservación/exportación; autorización del catálogo y parámetros institucionales.
 
 Esta actualización permite corregir la descripción técnica y el alcance del informe, pero no permite declarar todas las observaciones docentes resueltas ni cumplimiento íntegro de validación.
 
-[Volver al índice](../README.md)
 
 
 ## 10. Complemento de caracterización y evidencias (07/12)
@@ -120,12 +118,12 @@ Fuente: MiHUB(1).docx, versión documental 07/12/2026, pp. 2–15, y capturas(1)
 
 | Dimensión | Datos o mecanismos reportados | Alcance pendiente |
 | --- | --- | --- |
-| Perfil | Organización, perfil comunitario, intereses (1 a 8), preferencia de avisos | Captura de formulario y categorías reales |
+| Perfil | Organización, perfil comunitario, intereses (1 a 8), preferencia de avisos | Categorías específicas no acreditadas visualmente |
 | Recurrencia | UserTAG, historial de visitas, fechas y personas únicas | La frecuencia individual puede estudiarse desde el historial; no se acredita un KPI específico de recurrencia |
 | Espacios | Espacio, modalidad, motivo de reserva, duración programada, asistentes e ingreso efectivo | Distinguir agenda de uso real; salida solo según origen |
 | Comunidad | Inscripciones y asistencias efectivas a actividades | Separar asistencia de entrada física y evitar duplicidades |
 | Patrones temporales | Día y hora, rangos y comparación con período previo equivalente | Contrastar cálculo con conjunto ficticio conocido |
-| Actividad de hoy | Ingresos y asistencias del día y actividades publicadas actuales/próximas | Indicador descrito en p. 4; falta captura del panel |
+| Actividad de hoy | Ingresos y asistencias del día y actividades publicadas actuales/próximas | Indicador descrito en p. 4; respaldo documental |
 
 Las horas reservadas incluyen confirmadas y expiradas/no-show y excluyen canceladas. El uso efectivo requiere visita. El calendario no mide ocupación física en tiempo real. La base SQLite operativa es data/hub.db; las pruebas utilizan base temporal según la documentación. No publicar la base operativa.
 
@@ -136,7 +134,7 @@ Las horas reservadas incluyen confirmadas y expiradas/no-show y excluyen cancela
 | 10–11, pp. 12–13 | Escáner y previsualización de pase válido pendiente | No acredita confirmación final ni prueba física de cámara |
 | 12–14, pp. 14–15 | Historial, Excel abierto y control de exportación | No sustituye XLSX de prueba ni conciliación con panel |
 
-Los originales se conservan fuera del repositorio hasta disponer de copias desidentificadas. Las capturas de formulario y dashboard siguen pendientes.
+Los originales se conservan fuera del repositorio hasta disponer de copias desidentificadas. El equipo seleccionó estas 14 imágenes como conjunto definitivo; no se requieren capturas adicionales para esta versión documental. El formulario y el dashboard se describen mediante MiHUB, sin evidencia visual específica.
 
 ### Dedicación estimada, no medida (p. 6)
 
@@ -152,3 +150,5 @@ Los originales se conservan fuera del repositorio hasta disponer de copias desid
 No hay planilla verificable ni costos cuantificados. No utilizar estos rangos como horas reales ni afirmar costo cero.
 
 Referencia: documento interno del equipo, *HUB PROVIDENCIA 8: Sistema de reservas, accesos y comunidad. Documentación funcional, técnica y evidencia visual*, versión documental 7 de diciembre de 2026. Los archivos de código y pruebas citados por el documento no se recibieron directamente.
+
+[Volver al índice](../README.md)
