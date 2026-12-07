@@ -1,4 +1,4 @@
-# Actualización técnica aportada por Juan — 07/12/2026
+# Actualización técnica — 07/12/2026
 
 **Proyecto académico:** HUB CONECTA · Equipo INGENIA 5.  
 **Fuente recibida:** MiHUB.docx y capturas.zip, aportados por el responsable de desarrollo a través de Xiomara.  
