@@ -3,7 +3,7 @@
 **Proyecto:** HUB CONECTA · Desafío 01: Caracterización de usuarios del Hub Providencia.  
 **Equipo participante:** Xiomara Quiroz, Michelle Jara, Juan Millapán, Felipe Cornejo y Joaquín Aguilera.  
 **Documentación retrospectiva:** 07/12/2026.  
-**Fuentes:** relato de Xiomara Quiroz y fotografías reales aportadas por el equipo. Se recibieron además tres videos y un archivo ZIP de folletos, pendientes de revisión de contenido.
+**Fuentes:** relato de Xiomara Quiroz y fotografías reales aportadas por el equipo. Se recibieron además tres videos y un ZIP con dos caras del folleto. Se extrajeron las caras y se inspeccionaron fotogramas de los videos para identificar el registro visual del stand; no se realizó transcripción del audio.
 
 ## 1. Objetivo de la jornada
 
@@ -39,7 +39,7 @@ El equipo complementó el relato indicando que dispuso un computador al centro y
 
 ## 5. Inventario de evidencias recibidas
 
-Los archivos se recibieron en la conversación de trabajo el 07/12. **La recepción no equivale a su publicación en GitHub.** Su incorporación al repositorio está pendiente.
+Los archivos se recibieron en la conversación de trabajo el 07/12. **La recepción no equivale a su publicación en GitHub.** Los archivos visuales se incorporaron al repositorio: fotografías y póster en WebP, dos caras del folleto extraídas del ZIP y tres copias optimizadas de los videos.
 
 | ID | Archivo | Alcance documental |
 | --- | --- | --- |
@@ -48,11 +48,11 @@ Los archivos se recibieron en la conversación de trabajo el 07/12. **La recepci
 | F03 | MVIMG_20261203_150737.webp | Fotografía del stand aportada para la jornada. |
 | F04 | MVIMG_20261203_150739.webp | Fotografía del stand aportada para la jornada. |
 | F05 | MVIMG_20261203_163155.webp | Registro fotográfico aportado junto a las imágenes del equipo y stand. |
-| V01 | VID_20261203_143800.mp4 | Video recibido; contenido y duración pendientes de revisión. |
-| V02 | VID_20261203_150529.mp4 | Video recibido; contenido y duración pendientes de revisión. |
-| V03 | VID_20261203_150742.mp4 | Video recibido; contenido y duración pendientes de revisión. |
+| V01 | VID_20261203_143800.mp4 | Video recibido; copia optimizada publicada; no se ha transcrito el audio. |
+| V02 | VID_20261203_150529.mp4 | Video recibido; copia optimizada publicada; no se ha transcrito el audio. |
+| V03 | VID_20261203_150742.mp4 | Video recibido; copia optimizada publicada; no se ha transcrito el audio. |
 | M01 | POSTER CAPSTONE(2).webp | Copia digital del póster, cuya impresión y uso confirmó el equipo. |
-| M02 | FOLLETO CAPSTONE(1).zip | Archivo de folletos recibido; contenido interno pendiente de revisión. |
+| M02 | FOLLETO CAPSTONE(1).zip | Archivo de folletos recibido; contiene 1.png y 2.png; ambas caras se publican en WebP. |
 
 Los nombres de archivo no sustituyen la comprobación de metadatos. La fecha de la actividad y los roles se documentan principalmente mediante el relato del equipo y el contexto fotográfico compartido.
 
@@ -71,7 +71,7 @@ No se han informado número de visitantes, calificaciones, premios ni mediciones
 1. Completar las respuestas dadas a los jueces si el equipo las recuerda; las tres preguntas ya están registradas como paráfrasis.
 2. Complementar las vistas e interacción descritas con operaciones concretas ejecutadas, cantidad de participantes si se conoce y origen de los datos utilizados.
 3. Contrastar el aprendizaje propuesto con el equipo y documentar ajustes posteriores efectivamente realizados.
-4. Revisar los videos y el ZIP e incorporar evidencias seleccionadas al repositorio.
+4. Evidencias visuales incorporadas; revisar o transcribir el audio de los videos si se requiere documentar intervenciones concretas.
 5. Referenciar esta jornada en actividades y evidencias de implementación del informe final; presentar resultados de pruebas únicamente cuando existan registros.
 
 [Preparación de la feria y pitch](./Preparacion%20de%20la%20feria%20y%20guion%20del%20pitch%202026.md) · [Preparación del póster](./Preparacion%20grupal%20del%20poster%20noviembre%202026.md) · [Volver al índice](../README.md)
@@ -128,3 +128,50 @@ Esta mejora se vincula con la dificultad descrita en el apartado 10: durante una
 **Alcance de la evidencia:** declaración del equipo; no se aportaron registros de ensayos, preguntas practicadas ni una evaluación individual que permita asegurar que todos responden correctamente cualquier pregunta.
 
 Este registro corresponde a una mejora de comunicación y preparación para la exposición. No acredita cambios técnicos en la plataforma ni resultados de la defensa final, todavía pendiente.
+
+
+## 12. Galería de la feria
+
+Fotografías reales aportadas por el equipo, publicadas sin modificar su contenido. Las descripciones se limitan a lo visible.
+
+### Vista del stand y materiales de difusión
+
+![Vista del stand y materiales de difusión](../imagenes/feria-2026-12-03/MVIMG_20261203_143739.webp)
+
+### Montaje del stand con póster, dispositivos y decoración
+
+![Montaje del stand con póster, dispositivos y decoración](../imagenes/feria-2026-12-03/MVIMG_20261203_143752.webp)
+
+### Disposición de los equipos y folletos
+
+![Disposición de los equipos y folletos](../imagenes/feria-2026-12-03/MVIMG_20261203_150737.webp)
+
+### Material informativo y recursos de exposición
+
+![Material informativo y recursos de exposición](../imagenes/feria-2026-12-03/MVIMG_20261203_150739.webp)
+
+### Registro grupal del equipo en el stand
+
+![Registro grupal del equipo en el stand](../imagenes/feria-2026-12-03/MVIMG_20261203_163155.webp)
+
+## 13. Videos de la jornada
+
+Copias optimizadas para consulta en GitHub: conservan la duración completa y el audio; se redujeron resolución y peso, sin recortar escenas. Los enlaces permiten abrir o descargar los MP4 aunque GitHub no muestre un reproductor dentro del Markdown.
+
+- [Video 1 — recorrido del stand (aprox. 17 s)](../videos/feria-2026-12-03/VID_20261203_143800.mp4) · [Abrir MP4](https://raw.githubusercontent.com/ximiiiiii/Bitacora_Ingenia5/main/videos/feria-2026-12-03/VID_20261203_143800.mp4)
+- [Video 2 — dispositivos y materiales (aprox. 6 s)](../videos/feria-2026-12-03/VID_20261203_150529.mp4) · [Abrir MP4](https://raw.githubusercontent.com/ximiiiiii/Bitacora_Ingenia5/main/videos/feria-2026-12-03/VID_20261203_150529.mp4)
+- [Video 3 — disposición del stand (aprox. 6 s)](../videos/feria-2026-12-03/VID_20261203_150742.mp4) · [Abrir MP4](https://raw.githubusercontent.com/ximiiiiii/Bitacora_Ingenia5/main/videos/feria-2026-12-03/VID_20261203_150742.mp4)
+
+## 14. Material impreso
+
+### Póster
+
+![Póster HUB CONECTA](../imagenes/feria-2026-12-03/poster-hub-conecta.webp)
+
+### Folleto — exterior
+
+![Exterior del folleto](../imagenes/feria-2026-12-03/folleto-cara-1.webp)
+
+### Folleto — interior
+
+![Interior del folleto](../imagenes/feria-2026-12-03/folleto-cara-2.webp)

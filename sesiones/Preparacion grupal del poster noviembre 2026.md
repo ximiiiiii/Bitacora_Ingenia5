@@ -42,7 +42,7 @@ El flujo ilustrado corresponde al caso de una visita con reserva. No sustituye l
 
 **Producto obtenido:** póster elaborado para el stand. Xiomara confirma que la versión adjunta fue **impresa y utilizada**. No se dispone en este relato de fecha exacta de impresión, costo, responsable de impresión ni dimensiones verificadas.
 
-**Archivo aportado:** «POSTER CAPSTONE(1).webp», recibido el 07/12/2026. La copia de la imagen está disponible en la conversación de trabajo; su incorporación como archivo al repositorio queda pendiente.
+**Archivo aportado:** «POSTER CAPSTONE(1).webp», recibido el 07/12/2026. La copia digital se incorporó al repositorio en la actualización documental del 07/12.
 
 La imagen del póster respalda el material comunicacional producido. Las representaciones de pantallas no se consideran capturas verificadas del prototipo ni sustituyen pruebas de sus funciones. El destino y funcionamiento del QR de difusión no se han verificado en esta entrada. Los aportes enunciados no se presentan como mejoras cuantificadas.
 
@@ -57,10 +57,17 @@ El material relaciona el registro de cuentas, reservas y asistencia con la obten
 - [x] Aportes individuales identificados.
 - [x] Impresión y utilización confirmadas por el equipo.
 - [x] Copia digital aportada para la actualización documental.
-- [ ] Incorporar la copia digital al repositorio.
+- [x] Incorporar la copia digital al repositorio.
 - [ ] Complementar con fotografías del montaje y utilización en el stand.
 - [ ] Documentar participación, demostración y comentarios de la feria en su entrada correspondiente.
 
 Esta entrada documenta la preparación del póster y no acredita por sí sola todos los hitos de noviembre ni la evaluación de la feria.
 
 [Seguimiento del 21/11](./2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md) · [Volver al índice](../README.md)
+
+
+## Evidencia visual — póster impreso y utilizado
+
+![Póster HUB CONECTA elaborado por el equipo](../imagenes/feria-2026-12-03/poster-hub-conecta.webp)
+
+[Ver fotografías del póster montado en la feria](./2026-12-03%20Feria%20Capstone%20y%20competencia%20de%20pitch.md).

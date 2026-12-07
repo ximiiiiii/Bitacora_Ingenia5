@@ -79,3 +79,20 @@ Con HUB CONECTA no buscamos solamente digitalizar las reservas, sino transformar
 Completar el registro de la feria del 03/12 con participantes, roles efectivamente ejercidos, montaje, demostración, preguntas, dificultades, retroalimentación y evidencias disponibles. Incorporar los folletos y las diapositivas realmente utilizadas cuando estén disponibles.
 
 [Preparación grupal del póster](./Preparacion%20grupal%20del%20poster%20noviembre%202026.md) · [Volver al índice](../README.md)
+
+
+## Material gráfico utilizado
+
+Las dos caras del folleto se extrajeron del ZIP aportado y se publican como imágenes WebP para facilitar su visualización. Se conserva el contenido del material utilizado; sus afirmaciones no sustituyen resultados de pruebas.
+
+### Folleto — cara exterior
+
+![Cara exterior del folleto HUB CONECTA](../imagenes/feria-2026-12-03/folleto-cara-1.webp)
+
+### Folleto — cara interior
+
+![Cara interior del folleto HUB CONECTA](../imagenes/feria-2026-12-03/folleto-cara-2.webp)
+
+### Póster
+
+![Póster utilizado en el stand](../imagenes/feria-2026-12-03/poster-hub-conecta.webp)

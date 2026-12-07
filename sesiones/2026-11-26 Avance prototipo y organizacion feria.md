@@ -49,7 +49,7 @@ El estado de la lista corresponde a la nota de organización; los elementos sin 
 
 **Archivo:** «image(20261207-162239).webp», recibido el 07/12/2026. Contiene la distribución de integrantes entre pitch y stand, tareas y lista de materiales.
 
-La captura respalda la organización del equipo. El relato retrospectivo respalda la descripción de la conversación y demostración en clase. La captura no es una fotografía de la demostración y su incorporación como archivo al repositorio está pendiente.
+La captura respalda la organización del equipo. El relato retrospectivo respalda la descripción de la conversación y demostración en clase. La captura no es una fotografía de la demostración y fue incorporada al repositorio el 07/12.
 
 ## 6. Resultados y continuidad
 
@@ -61,3 +61,8 @@ La captura respalda la organización del equipo. El relato retrospectivo respald
 **Pendientes para completar la trazabilidad:** precisar qué funciones se mostraron, incorporar comentarios docentes si los hubo, adjuntar evidencias disponibles y documentar posteriormente el montaje y la participación real en la feria. No se atribuyen resultados de pruebas ni acuerdos de aceptación no informados.
 
 [Seguimiento del 21/11](./2026-11-21%20Seguimiento%20Unidad%203%20y%20preparacion%20cierre.md) · [Volver al índice](../README.md)
+
+
+## Evidencia visual — distribución de tareas
+
+![Nota de organización de pitch, stand, materiales y responsabilidades](../imagenes/organizacion/2026-11-26-distribucion-tareas.webp)
