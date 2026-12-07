@@ -111,4 +111,20 @@ La única dificultad comunicada por Xiomara para esta jornada fue que un integra
 
 Se registra como una situación de exposición oral resuelta mediante apoyo grupal; no se identifica al integrante ni se transforma en una falla técnica del prototipo. El relato no detalla el contenido final de la respuesta.
 
-**Aprendizaje que se propone revisar con el equipo:** preparar respuestas compartidas sobre decisiones, limitaciones y posibles cambios desde el inicio, y ensayar preguntas abiertas para que todos puedan explicar el proyecto. Esta recomendación surge del análisis posterior; no se presenta como ensayo o mejora ya ejecutados.
+**Seguimiento confirmado por el equipo:** después de la feria, los integrantes reforzaron la preparación de las presentaciones orales para que cada uno pudiera responder preguntas sobre HUB CONECTA. El detalle se registra en el apartado 11.
+
+
+## 11. Ajustes posteriores a la feria: preparación oral del equipo
+
+**Período:** después de la feria del 03/12 y antes de esta actualización del 07/12/2026. No se informaron fechas exactas ni cantidad de reuniones.  
+**Fuente:** confirmación de Xiomara Quiroz durante la actualización de la bitácora.
+
+Tras la experiencia de la feria, el equipo concentró sus mejoras principalmente en las presentaciones orales. Procuró que cada integrante pudiera responder preguntas relacionadas con HUB CONECTA, ampliando la preparación más allá de la parte asignada a cada expositor.
+
+Esta mejora se vincula con la dificultad descrita en el apartado 10: durante una pregunta de los jueces, un integrante necesitó apoyo del grupo para responder. A partir de esa experiencia, el equipo reforzó la preparación conjunta con el propósito de que todos pudieran explicar el proyecto.
+
+**Ajuste reportado:** fortalecimiento de la preparación oral de los integrantes.  
+**Objetivo:** favorecer el dominio compartido del proyecto y la respuesta a preguntas durante la defensa final.  
+**Alcance de la evidencia:** declaración del equipo; no se aportaron registros de ensayos, preguntas practicadas ni una evaluación individual que permita asegurar que todos responden correctamente cualquier pregunta.
+
+Este registro corresponde a una mejora de comunicación y preparación para la exposición. No acredita cambios técnicos en la plataforma ni resultados de la defensa final, todavía pendiente.
