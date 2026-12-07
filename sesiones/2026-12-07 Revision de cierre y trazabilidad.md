@@ -58,9 +58,9 @@ Esta tabla es una lista de verificación, no una declaración de resultados ni d
 | 29/10: entrega y exposición | Informe y presentación PDF disponibles; la entrada conserva la planificación. Confirmar realización y participación. |
 | 05/11, 12/11 y 19/11 | Hitos mencionados en el calendario; faltan registros específicos de lo ejecutado. |
 | 21/11 | Seguimiento publicado con funcionalidades reportadas y pendientes. |
-| 26/11 | Avance previsto; confirmar tareas, demostración, participantes y comentarios. |
-| 03/12 | Feria prevista; confirmar participación, demostración, roles, preguntas y aprendizajes. |
-| 07/12 | Revisión documental actual y preparación del informe; no se declara entrega final realizada. |
+| 26/11 | Demostración en clase y organización documentadas en entrada específica; detalle de operaciones y comentarios aún por completar. |
+| 03/12 | Participación, roles, montaje, demostración, preguntas y mejora oral documentados; galería y videos publicados. |
+| 07/12 | Entrega formal confirmada por el equipo en entrada específica; copia exacta y comprobante pendientes. |
 | 10/12 | Defensa planificada según calendario registrado; aún no se presenta como realizada. |
 
 Si se reconstruye una sesión posteriormente, indicar tanto **fecha de la actividad** como **fecha de documentación retrospectiva** y fuente del recuerdo o respaldo. No inventar reuniones ni distribuir artificialmente avances entre fechas.
@@ -99,7 +99,7 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 - [ ] Recibir capturas del registro de usuario y dashboard.
 - [ ] Confirmar tecnología y versión realmente utilizadas con el desarrollador.
 - [ ] Incorporar resultados reales de pruebas y ajustes.
-- [ ] Documentar feria y retroalimentación efectivamente recibida.
+- [x] Documentar feria, preguntas de jueces y ajuste de preparación oral, con imágenes y videos.
 - [ ] Actualizar índice y documentación técnica con los avances comprobados.
 - [ ] Completar informe final y verificar coherencia entre sus afirmaciones y la bitácora.
 - [ ] Contrastar con rúbrica de evaluación si existe como documento separado.
@@ -113,3 +113,7 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 - Confirmación del equipo el 07/12 sobre próxima recepción de capturas.
 
 [Volver al índice](../README.md)
+
+## Actualización de seguimiento después de incorporar evidencias
+
+Las entradas del 26/11 y 03/12 y los registros de preparación ya están publicados. Las fotografías, videos optimizados, póster, folletos y captura de organización se enlazan en sus sesiones. Permanecen abiertas las comprobaciones técnicas y de caracterización, la resolución documentada de O01–O10 y la identificación de la versión final del informe. La defensa del 10/12 sigue siendo una actividad futura.
