@@ -21,7 +21,7 @@ Según lo informado, todos aportaron a la recopilación y revisión. No se atrib
 
 Xiomara comunica que, después de la preparación y revisión conjunta, el grupo realizó la **entrega formal del informe final**.
 
-La entrega se registra según esta confirmación del equipo. Aún no se ha incorporado en esta entrada la versión exacta enviada, comprobante, hora, plataforma utilizada o integrante que efectuó el envío. No se confunde la entrega declarada con una comprobación de cumplimiento íntegro de la plantilla o de la rúbrica.
+La entrega se registra según esta confirmación del equipo. El equipo facilitó posteriormente el PDF identificado como informe final definitivo. No se dispone del comprobante, hora, plataforma utilizada o integrante que efectuó el envío, por lo que no se ha comprobado de manera independiente que el archivo sea idéntico al enviado. No se confunde la entrega declarada con una comprobación de cumplimiento íntegro de la plantilla o de la rúbrica.
 
 ## 4. Resultados documentados
 
@@ -36,13 +36,29 @@ La entrega se registra según esta confirmación del equipo. Aún no se ha incor
 | --- | --- |
 | Relato de preparación y revisión colaborativa | Confirmado por Xiomara el 07/12. |
 | Entrega formal | Confirmada por el equipo mediante el relato. |
-| Copia exacta del informe enviado | Pendiente de incorporación e identificación de versión. |
+| Informe final definitivo | PDF de 58 páginas recibido e identificado; publicación de copia apta para difusión pendiente. |
 | Comprobante y detalles de envío | Pendientes de incorporación, si están disponibles. |
 | Retroalimentación o calificación de esta entrega | No informadas. |
 
 Si se realizan correcciones después de la entrega, deben identificarse como una versión posterior, sin sustituir silenciosamente la copia enviada.
 
-## 6. Continuidad hacia la defensa final
+## 6. Identificación de la versión final
+
+| Elemento | Descripción |
+| --- | --- |
+| Archivo recibido | Informe final Proyecto Capstone Intermedio(3).pdf |
+| Título | HUB CONECTA: plataforma digital para el registro, cuantificación y caracterización de usuarios del Hub Providencia |
+| Equipo | INGENIA 5, cinco integrantes |
+| Fecha consignada | Diciembre de 2026 |
+| Extensión | 58 páginas |
+| Estructura | Once capítulos, referencias bibliográficas y anexos |
+| Plataforma de demostración | [HUB CONECTA](https://hub-providencia.tailaf2d6a.ts.net/) |
+| Estado | Versión final facilitada por el equipo y contrastada con entradas centrales de la bitácora |
+| Publicación | Pendiente de preparar una copia apta para difusión; no se genera un enlace a un archivo inexistente |
+
+El documento integra el diagnóstico, propuesta, modelo de uso, arquitectura, alcance, factibilidad, ética, riesgos, ejecución y resultados, conclusiones y declaración de IA. Se mantienen las limitaciones de validación, las once pruebas focalizadas aprobadas y los cuatro fallos reportados en la suite completa. La comparación documental no sustituye una auditoría del código ni una evaluación institucional.
+
+## 7. Continuidad hacia la defensa final
 
 La preparación de la presentación ante comisión continúa como actividad diferenciada de la entrega del informe. De acuerdo con las instrucciones comunicadas al equipo: PPT hasta el 09/12 a las 23:59, plantilla obligatoria, exposición de 10 minutos con participación de todos y 5 minutos de preguntas. Jornada del 10/12 de 14:00 a 17:15, seguida del cierre en auditorio.
 
