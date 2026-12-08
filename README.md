@@ -8,13 +8,13 @@
 
 **Equipo: INGENIA 5 — HUB CONECTA**
 
-| Integrante | RUT | Carrera |
-| --- | --- | --- |
-| Xiomara Quiroz | 21.452.151-2 | Ing. Civil Industrial |
-| Michelle Jara | 21.589.791-5 | Ing. Civil Industrial |
-| Felipe Cornejo | 20.383.101-3 | Ing. Civil Industrial |
-| Joaquín Aguilera | 21.530.306-3 | Ing. Civil Industrial |
-| Juan Millapán | 21.732.637-0 | Ing. Civil en Computación e Informática |
+| Integrante | Carrera |
+| --- | --- |
+| Xiomara Quiroz | Ing. Civil Industrial |
+| Michelle Jara | Ing. Civil Industrial |
+| Felipe Cornejo | Ing. Civil Industrial |
+| Joaquín Aguilera | Ing. Civil Industrial |
+| Juan Millapán | Ing. Civil en Computación e Informática |
 
 ---
 
@@ -27,6 +27,10 @@
 Diseñar y desarrollar durante el semestre una propuesta funcional que permita registrar, caracterizar y analizar a los usuarios del Hub Providencia, incorporando información relevante sobre sus perfiles, frecuencia de visita y utilización de los espacios, cumpliendo con el 100 % de las entregas y plazos establecidos durante el proyecto.
 
 ---
+
+## Acceso al prototipo
+
+[HUB CONECTA — plataforma web](https://hub-providencia.tailaf2d6a.ts.net/). Dirección de demostración facilitada por el equipo; disponibilidad no comprobada de forma independiente.
 
 ## Estructura del repositorio
 
@@ -59,9 +63,9 @@ Diseñar y desarrollar durante el semestre una propuesta funcional que permita r
 | 26-11-2026 | [Avance del prototipo y organización de la feria](./sesiones/2026-11-26%20Avance%20prototipo%20y%20organizacion%20feria.md) | Demostración en clase a la profesora; distribución de tareas, roles de pitch y stand y materiales previstos. |
 | Previo al 03/12/2026 | [Preparación de la feria y guion del pitch](./sesiones/Preparacion%20de%20la%20feria%20y%20guion%20del%20pitch%202026.md) | Revisión por Discord de materiales, decoración, compras, llegada y guion utilizado en la competencia de pitch. |
 | 03-12-2026 | [Feria Capstone y competencia de pitch](./sesiones/2026-12-03%20Feria%20Capstone%20y%20competencia%20de%20pitch.md) | Montaje grupal, exposición a visitantes y jueces, pitch de Felipe y Joaquín y atención conjunta posterior. |
-| 07-12-2026 | [Actualización técnica aportada por Juan](./sesiones/2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md) | Tecnologías, pases, actividades, acompañantes, salidas, métricas y pruebas reportadas; resultados de pruebas, caracterización e inventario visual. |
+| 07-12-2026 | [Actualización técnica aportada por Juan](./sesiones/2026-12-07%20Actualizacion%20tecnica%20aportada%20por%20Juan.md) | Tecnologías, funcionalidades, caracterización, indicadores, pruebas e inventario visual. |
 | 07-12-2026 | [Revisión de cierre y trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) | Observaciones docentes, caracterización y dashboard; cronología y evidencias necesarias para el informe final. |
-| 07-12-2026 | [Preparación y entrega del informe final](./sesiones/2026-12-07%20Preparacion%20y%20entrega%20del%20informe%20final.md) | Recopilación y revisión grupal por Discord; entrega formal confirmada por el equipo, con copia enviada y comprobante pendientes de incorporación. |
+| 07-12-2026 | [Preparación y entrega del informe final](./sesiones/2026-12-07%20Preparacion%20y%20entrega%20del%20informe%20final.md) | Recopilación y revisión grupal por Discord; entrega formal confirmada por el equipo, con PDF final identificado; publicación y comprobante pendientes. |
 | Previo al 10/12/2026 | [Preparación de la defensa final](./sesiones/Preparacion%20de%20la%20defensa%20final%20diciembre%202026.md) | Ensayos por Discord, revisión de intervenciones, cronómetro y planificación de PPT obligatoria. Defensa pendiente. |
 
 ---
@@ -81,7 +85,7 @@ La propuesta evolucionó desde un QR personal y autoatención hacia cuentas de u
 
 ## Estado técnico al 07/12/2026
 
-HUB CONECTA incorpora, según documentación del desarrollador, cuentas y perfiles comunitarios, reservas y acompañantes, pases de acceso libre, validación QR y registro manual por UserTAG, ingresos y salidas según modalidad, actividades comunitarias, analítica administrativa y exportación Excel. La arquitectura utiliza Python, FastAPI, SQLite, SQLAlchemy, HTML/Jinja2, CSS y JavaScript.
+HUB CONECTA incorpora, según documentación del desarrollador, cuentas y perfiles comunitarios, reservas y acompañantes, pases de acceso libre, validación QR y registro manual por UserTAG, ingresos y salidas según modalidad, actividades comunitarias, analítica administrativa y exportación Excel. La arquitectura utiliza Python, FastAPI, SQLite, SQLAlchemy, HTML/Jinja2, CSS y JavaScript. El informe final (p. 18) declara que el equipo dispone del código fuente; no se recibió una copia ni se verificó su versión durante esta revisión.
 
 La caracterización considera organización, perfil comunitario, intereses, espacios, modalidades y patrones temporales. Las reservas, visitas y asistencias son eventos diferenciados. El dashboard describe personas únicas, ingresos, nuevas cuentas, reservas utilizadas, asistencias, tasa de asistencia a actividades, uso por espacio/perfil, demanda temporal, reservas por sala y actividad del día. Las horas reservadas no equivalen a permanencia ni a ocupación física en tiempo real.
 
@@ -105,9 +109,9 @@ Los originales con datos personales o códigos funcionales no se publican sin pr
 | Hitos del 05/11, 12/11 y 19/11 | Sin registro específico de ejecución |
 | Seguimiento, demostración del 26/11 y feria del 03/12 | Registrados |
 | Documentación técnica y conjunto visual seleccionado | Inventariados; publicación de copias protegidas según disponibilidad |
-| Observaciones docentes | Registradas y contrastadas parcialmente en la [matriz de trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) |
+| Observaciones docentes | Las diez observaciones abordadas documentalmente; validaciones pendientes según la [matriz de trazabilidad](./sesiones/2026-12-07%20Revision%20de%20cierre%20y%20trazabilidad.md) |
 | Validación formal y piloto en terreno | Sin respaldo suficiente para declarar cumplimiento integral |
-| Informe final del 07/12 | Entrega confirmada por el equipo; copia exacta y comprobante por incorporar |
+| Informe final del 07/12 | Entrega confirmada por el equipo; PDF final de 58 páginas identificado; publicación y comprobante pendientes |
 | Defensa del 10/12 | Planificada |
 
 ## Próximos hitos y pendientes
@@ -115,7 +119,7 @@ Los originales con datos personales o códigos funcionales no se publican sin pr
 - PPT: 09/12 a las 23:59, plantilla obligatoria sin alterar diseño ni estructura.
 - Defensa: 10/12, jornada de 14:00 a 17:15 y cierre en auditorio; exposición de 10 minutos con todos los integrantes y 5 minutos de preguntas, sin celulares ni apuntes para lectura.
 - Completar respaldos no visuales cuando estén disponibles: versión del código, logs y correcciones, validación física, contraste de cálculos, costos, reglas institucionales y protección de datos.
-- Incorporar copia exacta del informe y comprobante de entrega, y posteriormente registrar la defensa.
+- Publicar una copia del PDF final apta para difusión, incorporar comprobante de entrega si está disponible y posteriormente registrar la defensa.
 
 No se exige ampliar el conjunto de capturas seleccionado. La ausencia de imágenes del formulario y dashboard se conserva como límite de evidencia, no como ausencia de implementación.
 
@@ -126,3 +130,7 @@ No se exige ampliar el conjunto de capturas seleccionado. La ausencia de imágen
 - Registros, fotografías, videos, informes y presentaciones del equipo enlazados en el índice.
 - Documento técnico interno MiHUB(1).docx, versión 07/12/2026, y conjunto de 14 capturas.
 - Retroalimentación docente y formato obligatorio del informe final, sistematizados en la entrada de trazabilidad.
+
+## Contraste con el informe final
+
+El PDF definitivo facilitado por el equipo, de 58 páginas y fechado en diciembre de 2026, contiene once capítulos, referencias y anexos. Su objetivo general (p. 5) es desarrollar un prototipo que registre, cuantifique y caracterice usuarios mediante cuentas, reservas, visitas espontáneas y actividades, generando indicadores para la gestión institucional. Es coherente con el objetivo SMART histórico, que se conserva sin modificaciones. Las diez observaciones docentes se abordan en el texto, con distintos niveles de respaldo práctico. La valorización referencial del desarrollo a $5.000 por hora-persona es de $860.000–$1.310.000 (escenario central: $1.085.000); no corresponde a gastos reales. Véanse las entradas de entrega y trazabilidad. La copia PDF no se encuentra todavía publicada en este repositorio.
