@@ -102,7 +102,8 @@ Usar datos ficticios o desidentificados en respaldos públicos. Una captura demu
 - [ ] Incorporar logs, casos individuales, correcciones y reejecución.
 - [x] Documentar feria, preguntas de jueces y ajuste de preparación oral, con imágenes y videos.
 - [x] Actualizar documentación técnica con alcance y evidencia reportados por Juan; verificar código y cálculos por separado.
-- [ ] Verificar coherencia de la copia exacta del informe final entregado con la bitácora.
+- [x] Contrastar el PDF final de 58 páginas facilitado por el equipo con las entradas centrales de la bitácora.
+- [ ] Publicar una copia apta para difusión y vincular comprobante de entrega, si está disponible.
 - [ ] Contrastar con rúbrica de evaluación si existe como documento separado.
 
 ## 7. Fuentes de esta revisión
@@ -137,5 +138,30 @@ Consultar la [entrada técnica ampliada](./2026-12-07%20Actualizacion%20tecnica%
 | O10 | Campos de caracterización y reglas del dashboard documentados; sin respaldo visual específico ni contraste de cálculos | Parcial |
 
 Estos estados reflejan el aporte del material nuevo, no una auditoría completa de las correcciones ya efectuadas en el informe entregado. No se declara ninguna observación cerrada exclusivamente por esta documentación.
+
+
+
+## Contraste con la versión definitiva del informe — cierre documental
+
+Se revisó el PDF final de 58 páginas facilitado por el equipo. Las matrices anteriores se conservan como registro del avance en cada revisión. La siguiente matriz actualiza el estado documental, sin atribuir validaciones no ejecutadas.
+
+| ID | Apartado del informe final | Estado documental | Límite o comprobación pendiente |
+| --- | --- | --- | --- |
+| O01 | 1.2, pp. 5–6 | Extractos de terreno incorporados | Campos exactos y recursos específicos no verificados |
+| O02 | 2.3, p. 9 | Tabla de cinco referentes y decisiones de diseño desarrollada | No implica integración de sistemas externos |
+| O03 | 2.2, p. 8 | UserTAG y procedimiento asistido descritos | Flujo sin cuenta no acreditado |
+| O04 | 3.2, p. 12; 5.2, p. 20 | Aprobación manual y modificación directa delimitadas fuera del alcance acreditado | No afirmar ejecución de funciones no verificadas |
+| O05 | 4.2, pp. 17–18 | Mecanismo transaccional y casos propuestos | Concurrencia no acreditada experimentalmente |
+| O06 | 5.3, p. 20 | Perfiles, muestra exploratoria, cinco tareas y roles propuestos | Ejecución formal con voluntarios no acreditada |
+| O07 | 5.3, p. 21 | Línea base, puntos de medición y variables definidos | No hay tiempos comparativos medidos |
+| O08 | 7.1, pp. 28–29 | Protocolo de archivos Excel desarrollado como propuesta | Responsables y política institucional por formalizar |
+| O09 | 8.2, pp. 30–31 | Verificación de titular y caso adverso planteados | Resultado práctico no acreditado |
+| O10 | 3.5, pp. 13–15; 9.2 | Dimensiones, indicadores y filtros descritos | Cálculos no contrastados independientemente |
+
+**Balance:** 10 de 10 observaciones abordadas en la redacción. Esto no equivale a cumplimiento integral de la rúbrica ni a resolución práctica de todas las observaciones.
+
+El informe declara que el equipo dispone del código fuente (p. 18); no se recibió una copia para inspección independiente. La plataforma de demostración se identifica en https://hub-providencia.tailaf2d6a.ts.net/. Se mantiene la distinción entre evidencia visual, implementación reportada, pruebas automatizadas focales y validación institucional.
+
+La defensa del 10/12 permanece planificada. No se inventarán registros para las fechas sin evidencia. Las 14 capturas originales constituyen el conjunto visual disponible; no se solicitan nuevas capturas. La publicación de los archivos que contienen identificadores exige una copia protegida.
 
 [Volver al índice](../README.md)
