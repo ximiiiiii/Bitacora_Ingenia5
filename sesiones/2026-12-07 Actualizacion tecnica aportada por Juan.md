@@ -151,4 +151,18 @@ No hay planilla verificable ni costos cuantificados. No utilizar estos rangos co
 
 Referencia: documento interno del equipo, *HUB PROVIDENCIA 8: Sistema de reservas, accesos y comunidad. Documentación funcional, técnica y evidencia visual*, versión documental 7 de diciembre de 2026. Los archivos de código y pruebas citados por el documento no se recibieron directamente.
 
+
+
+## 11. Contraste con el informe final definitivo
+
+El informe final de 58 páginas, facilitado por el equipo, declara en p. 18 que INGENIA 5 dispone del código fuente. Esto es compatible con que los archivos de código y logs originales no fueran entregados para esta revisión documental. No se acredita una versión o commit específico ni se ha inspeccionado el código independientemente.
+
+**Prototipo de demostración:** https://hub-providencia.tailaf2d6a.ts.net/ (disponibilidad no verificada de forma independiente).
+
+El informe confirma las tres modalidades, los indicadores y la diferenciación de reservas, visitas y asistencias; mantiene los casos de concurrencia como validación complementaria. La aprobación manual y modificación directa de reservas no forman parte del alcance funcional acreditado. La atención a personas sin cuenta se presenta como propuesta complementaria; para usuarios registrados sin teléfono se contempla UserTAG.
+
+La estimación de 172–262 horas-persona se valoriza en el informe a $5.000 por hora: $860.000–$1.310.000, con escenario central de 217 horas y $1.085.000. Son valores referenciales, no gastos efectuados.
+
+Se mantienen las 14 capturas originales como inventario disponible, sin afirmar que todas estén publicadas ni que acrediten cada operación. No se solicitan nuevas imágenes. Los resultados de pruebas se mantienen sin cambios: 11/11 focales y cuatro fallos de suite completa.
+
 [Volver al índice](../README.md)
